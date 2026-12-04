@@ -22,7 +22,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/vendas")
 @RequiredArgsConstructor
-@Tag(name = "12. Vendas", description = "Gerenciamento de vendas")
+@Tag(name = "13. Vendas", description = "Gerenciamento de vendas")
 public class VendasController {
 
     private static final long LIMITE_TAMANHO = 10L * 1024 * 1024;

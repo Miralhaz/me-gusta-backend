@@ -23,7 +23,7 @@ import school.sptech.megusta.service.RelatorioService;
 
 @RestController
 @RequestMapping("/relatorios")
-@Tag(name = "15. Relatórios", description = "Geração dinâmica e download de relatórios do sistema")
+@Tag(name = "14. Relatórios", description = "Geração dinâmica e download de relatórios do sistema")
 public class RelatorioController {
 
     private final RelatorioService relatorioService;

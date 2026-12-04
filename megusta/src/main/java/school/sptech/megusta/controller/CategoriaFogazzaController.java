@@ -33,7 +33,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/categoria-fogazza")
-@Tag(name = "06. Categorias de Fogazza", description = "Gerenciamento das categorias (ex: Salgadas, Doces, Especiais)")
+@Tag(name = "07. Categorias de Fogazza", description = "Gerenciamento das categorias (ex: Salgadas, Doces, Especiais)")
 public class CategoriaFogazzaController {
 
     private final CategoriaFogazzaService service;
