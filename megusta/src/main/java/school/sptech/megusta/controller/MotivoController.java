@@ -19,7 +19,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/motivos")
-@Tag(name = "10. Motivos", description = "Motivos pelas saídas de insumos do estoque")
+@Tag(name = "11. Motivos", description = "Motivos pelas saídas de insumos do estoque")
 @RequiredArgsConstructor
 public class MotivoController {
 

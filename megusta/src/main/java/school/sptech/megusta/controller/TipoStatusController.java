@@ -19,7 +19,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/tipo-status")
-@Tag(name = "08. Tipos de Status", description = "Gerenciamento dos status de pedidos e processos")
+@Tag(name = "09. Tipos de Status", description = "Gerenciamento dos status de pedidos e processos")
 public class TipoStatusController {
 
     public final TipoStatusService tipoStatusService;

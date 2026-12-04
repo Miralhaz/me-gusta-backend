@@ -19,7 +19,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/movimentacoes")
-@Tag(name = "16. Movimentações", description = "Consulta unificada de entradas e saídas de estoque")
+@Tag(name = "15. Movimentações", description = "Consulta unificada de entradas e saídas de estoque")
 public class MovimentacaoController {
 
     private final MovimentacaoService movimentacaoService;
