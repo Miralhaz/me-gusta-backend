@@ -20,7 +20,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/unidade-medidas")
-@Tag(name = "09. Unidades de Medida", description = "Gerenciamento das unidades de medida (ex: kg, g, L, ml)")
+@Tag(name = "10. Unidades de Medida", description = "Gerenciamento das unidades de medida (ex: kg, g, L, ml)")
 public class UnidadeMedidaController {
 
     private final UnidadeMedidaService unidadeMedidaService;

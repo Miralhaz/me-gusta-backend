@@ -15,7 +15,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/saidas-estoque")
-@Tag(name = "11. Saídas de Estoque", description = "Gerenciamento de saídas de produtos do estoque")
+@Tag(name = "12. Saídas de Estoque", description = "Gerenciamento de saídas de produtos do estoque")
 public class SaidaEstoqueController {
 
     private final SaidaEstoqueService service;

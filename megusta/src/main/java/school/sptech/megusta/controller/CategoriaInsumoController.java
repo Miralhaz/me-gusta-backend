@@ -27,7 +27,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/categoria-insumos")
-@Tag(name = "07. Categorias de Insumo", description = "Gerenciamento das categorias de ingredientes (ex: Laticínios, Carnes)")
+@Tag(name = "08. Categorias de Insumo", description = "Gerenciamento das categorias de ingredientes (ex: Laticínios, Carnes)")
 public class CategoriaInsumoController {
 
     private final CategoriaInsumoService service;
